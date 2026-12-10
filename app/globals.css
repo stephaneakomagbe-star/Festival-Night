@@ -1,0 +1,10 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-soft text-ink antialiased}
+@layer components{
+.card{@apply bg-white rounded-3xl border border-slate-200 p-6 sm:p-8}
+.input{@apply w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base outline-none focus:border-brand focus:ring-2 focus:ring-brand/20}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-5 py-3 font-semibold text-white hover:bg-blue-800 disabled:opacity-60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand}
+.btn-ghost{@apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2 font-semibold hover:bg-slate-50}
+.lbl{@apply mb-1 block text-sm font-semibold}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
